@@ -1,0 +1,7 @@
+streamlit
+pandas
+scikit-learn
+textblob
+plotly
+Flask
+requests
